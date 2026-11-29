@@ -17,4 +17,4 @@ Flip the switches so that inputs create outputs.
 
 ## External hardware
 
-LEDs
+LED
